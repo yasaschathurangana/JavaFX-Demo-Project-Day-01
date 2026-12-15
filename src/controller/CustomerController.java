@@ -22,6 +22,6 @@ public class CustomerController {
         String postalCode = txtpostalCode.getText();
 
         Customer customer = new Customer(id, userName, salary, email, address, postalCode);
-        System.out.println(customer);
+        System.out.println("Customer Object Created : "+customer);
     }
 }
